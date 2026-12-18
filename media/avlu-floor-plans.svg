@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="920" viewBox="0 0 1460 920" lang="en">
+  <title>Courtyard Villa — ground and upper floor layout</title>
+  <desc>10 × 12 m villa concept with a flexible ground floor and a semicircular balcony overlooking the pool.</desc>
+  <defs>
+    <style>
+      text{font-family:'Segoe UI',sans-serif;fill:#26372e}
+      .title{font-size:51px;font-weight:650}.heading{font-size:31px;font-weight:650}
+      .sub,.dim{font-size:17px;fill:#4d6255}.room{font-size:17px;font-weight:650}
+      .note{font-size:14px;font-weight:600;fill:#495e52}
+      .wall{fill:none;stroke:#29392e;stroke-width:6;stroke-linecap:square}
+      .glass{fill:none;stroke:#4d8581;stroke-width:4}
+      .detail{fill:none;stroke:#9b8c73;stroke-width:1.5}
+      .furn{fill:#f4ede2;stroke:#a69479;stroke-width:1.5}
+      .plan{fill:#faf5e9;stroke:#29392e;stroke-width:6}
+      .dimension{fill:none;stroke:#758279;stroke-width:1}
+      .separator{stroke:#97633d;stroke-width:4;stroke-dasharray:8 6}
+      .callout{fill:#343d2e;font-size:14px;font-weight:650}
+    </style>
+    <g id="garden">
+      <rect x="399" y="0" width="211" height="480" fill="#e4ebdc" rx="15"/>
+      <path d="M473 28 V451" stroke="#bfcbb6" stroke-width="2" stroke-dasharray="5 7"/>
+      <rect x="496" y="191" width="87" height="145" rx="18" fill="#d7eceb" stroke="#659491" stroke-width="2"/>
+      <path d="M509 210 H570 M509 219 H570 M509 228 H570" fill="none" stroke="#8eb8b4" stroke-width="2"/>
+      <text class="note" x="540" y="274" text-anchor="middle">Pool</text>
+      <g fill="#a6ba9d" stroke="#819b77" stroke-width="1">
+        <circle cx="550" cy="99" r="26"/><circle cx="572" cy="124" r="15"/>
+        <circle cx="548" cy="397" r="24"/><circle cx="574" cy="417" r="16"/>
+      </g>
+      <text class="note" x="541" y="52" text-anchor="middle">Garden</text>
+    </g>
+    <g id="stairs">
+      <rect x="19" y="171" width="69" height="154" fill="#eee5d6" stroke="#a69479" stroke-width="1.5"/>
+      <path d="M19 185H88 M19 199H88 M19 213H88 M19 227H88 M19 241H88 M19 255H88 M19 269H88 M19 283H88 M19 297H88 M19 311H88" class="detail"/>
+      <path d="M54 307V187 M48 194L54 187L60 194" fill="none" stroke="#495e52" stroke-width="2"/>
+    </g>
+    <g id="dimensions">
+      <path class="dimension" d="M0 -15V-41 M400 -15V-41 M0 -32H400 M-15 0H-41 M-15 480H-41 M-32 0V480"/>
+      <rect x="167" y="-43" width="66" height="22" fill="#fcfaf5"/>
+      <text class="dim" x="200" y="-26" text-anchor="middle">10 m</text>
+      <g transform="translate(-32 240) rotate(-90)">
+        <rect x="-32" y="-11" width="64" height="22" fill="#fcfaf5"/>
+        <text class="dim" y="6" text-anchor="middle">12 m</text>
+      </g>
+    </g>
+  </defs>
+
+  <rect width="1460" height="920" fill="#f0ede4"/>
+  <text class="title" x="55" y="75">Courtyard Villa</text>
+  <text class="sub" x="57" y="112">Two-storey smart home • 10 × 12 m footprint • Concept plan</text>
+  <rect x="42" y="147" width="669" height="670" rx="18" fill="#fcfaf5"/>
+  <rect x="749" y="147" width="669" height="670" rx="18" fill="#fcfaf5"/>
+  <text class="heading" x="76" y="203">Ground floor</text>
+  <text class="heading" x="783" y="203">Upper floor</text>
+
+  <g transform="translate(79 279)">
+    <use href="#garden"/>
+    <rect class="plan" x="0" y="0" width="400" height="480"/>
+    <path class="wall" d="M0 157H120 M120 0V76 M120 114V173 M120 224V310 M0 354H120 M120 354V419 M0 419H44 M80 419H120"/>
+    <path class="glass" d="M400 50V183 M400 268V411"/>
+    <path d="M400 50V183 M400 268V411" stroke="#d8e9e3" stroke-width="1.5"/>
+    <path d="M46 480H97" stroke="#fcfaf5" stroke-width="8"/>
+    <path d="M47 477V444 Q84 445 96 477" class="detail"/>
+    <use href="#stairs"/>
+    <path class="separator" d="M120 224H400"/>
+    <rect x="187" y="209" width="135" height="29" rx="14" fill="#f1dfc8" stroke="#bc9777"/>
+    <text class="callout" x="254.5" y="228" text-anchor="middle">Ceiling blind</text>
+
+    <rect class="furn" x="137" y="16" width="146" height="24" rx="2"/>
+    <rect class="furn" x="160" y="94" width="119" height="36" rx="5"/>
+    <rect class="furn" x="318" y="94" width="52" height="86" rx="14"/>
+    <g fill="#e7ddca" stroke="#a69479">
+      <rect x="303" y="105" width="11" height="24" rx="3"/><rect x="303" y="145" width="11" height="24" rx="3"/>
+      <rect x="374" y="105" width="11" height="24" rx="3"/><rect x="374" y="145" width="11" height="24" rx="3"/>
+    </g>
+    <rect class="furn" x="170" y="271" width="131" height="36" rx="7"/>
+    <path class="detail" d="M179 281H292 M216 281V305 M258 281V305"/>
+    <rect class="furn" x="217" y="325" width="48" height="28" rx="12"/>
+    <path d="M235 459H305" stroke="#826d52" stroke-width="6" stroke-linecap="round"/>
+
+    <text class="room" x="60" y="76" text-anchor="middle">Pantry</text>
+    <text class="room" x="60" y="393" text-anchor="middle">WC</text>
+    <text class="room" x="155" y="74">Kitchen</text>
+    <text class="note" x="219" y="117" text-anchor="middle">Island</text>
+    <text class="note" x="343" y="80" text-anchor="middle">Dining area</text>
+    <text class="room" x="241" y="388" text-anchor="middle">Living room</text>
+    <text class="note" x="241" y="410" text-anchor="middle">Movie Mode</text>
+    <text class="room" x="136" y="456">Entrance</text>
+    <text class="note" x="72" y="507" text-anchor="middle">↑ Main entrance</text>
+    <use href="#dimensions"/>
+  </g>
+
+  <g transform="translate(786 279)">
+    <use href="#garden"/>
+    <rect class="plan" x="0" y="0" width="400" height="480"/>
+    <path class="wall" d="M0 157H90 M124 157H266 M304 157H400 M234 0V157 M180 202H207 M246 202H400 M180 202V270 M180 308V480 M0 354H102 M140 354H180"/>
+    <rect class="furn" x="35" y="32" width="79" height="89" rx="6"/>
+    <rect class="furn" x="44" y="40" width="60" height="20" rx="4"/>
+    <rect class="furn" x="323" y="31" width="51" height="78" rx="12"/>
+    <rect class="furn" x="30" y="383" width="104" height="34" rx="4"/>
+    <rect class="furn" x="236" y="219" width="103" height="118" rx="7"/>
+    <rect class="furn" x="246" y="230" width="37" height="24" rx="4"/>
+    <rect class="furn" x="291" y="230" width="37" height="24" rx="4"/>
+    <use href="#stairs"/>
+
+    <path d="M400 180 A95 95 0 0 1 400 370 Z" fill="#e2eeea" stroke="#81a5a0" stroke-width="2"/>
+    <path d="M400 180 A95 95 0 0 1 400 370" class="glass"/>
+    <path d="M400 196 A79 79 0 0 1 400 354" fill="none" stroke="#a6c2bc" stroke-width="1.5"/>
+    <path d="M400 183V220 M400 332V370" class="wall"/>
+    <path d="M396 220V332 M404 220V332 M396 277H404" class="glass"/>
+    <path d="M401 193H416 M401 357H416" class="detail"/>
+
+    <text class="room" x="131" y="65">Children's room</text>
+    <text class="room" x="260" y="75">Bathroom</text>
+    <text class="room" x="131" y="252" text-anchor="middle">Hall</text>
+    <text class="room" x="24" y="452">Study</text>
+    <text class="room" x="285" y="375" text-anchor="middle">Primary bedroom</text>
+    <text class="note" x="443" y="268" text-anchor="middle">Semicircular</text>
+    <text class="note" x="443" y="288" text-anchor="middle">balcony</text>
+    <text class="note" x="198" y="506" text-anchor="middle">Balcony access • Sliding glass door</text>
+    <use href="#dimensions"/>
+  </g>
+
+  <path class="separator" d="M58 861H101"/>
+  <text class="sub" x="114" y="867">Retractable interior blind</text>
+  <path class="glass" d="M495 861H538"/>
+  <text class="sub" x="551" y="867">Glazing / balcony glass railing</text>
+  <rect x="1004" y="849" width="24" height="24" rx="3" fill="#eee5d6" stroke="#a69479"/>
+  <path class="detail" d="M1006 857H1026 M1006 864H1026"/>
+  <text class="sub" x="1040" y="867">Stairs aligned on both floors</text>
+</svg>
+
+
